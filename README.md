@@ -1,2 +1,3 @@
-# Real-Estate
-XYZ Group, a leading real estate developer, announced the launch of its premium residential project “Green Heights” in Noida Extension, offering modern living spaces designed for urban families…
+# 🏢 Real Estate PR Writer (Python + AI)
+
+Generate media-ready press releases for real estate companies using Python and structured AI prompts.
